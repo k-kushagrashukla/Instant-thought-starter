@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Instant Thought Starter</title>
+  <link rel="stylesheet" href="style.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+
+<div class="container">
+  <h1>Instant Thought Starter</h1>
+  <p class="subtitle">Turn reading into thinking in seconds</p>
+
+  <textarea id="inputText" placeholder="Paste article or discussion..."></textarea>
+
+  <button onclick="generate()">Generate Insights</button>
+
+  <div id="output" class="hidden">
+    <div class="card">
+      <h2>Key Insights</h2>
+      <ul id="insights"></ul>
+    </div>
+
+    <div class="card">
+      <h2>Quick Questions</h2>
+      <ul id="questions"></ul>
+    </div>
+
+    <div class="card">
+      <h2>Thought Starters</h2>
+      <div id="starters"></div>
+    </div>
+
+    <div class="card">
+      <h2>Your Thought</h2>
+      <textarea id="userThought" placeholder="Click a starter or write your own..."></textarea>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
